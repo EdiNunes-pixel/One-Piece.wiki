@@ -1,3 +1,3 @@
-## Welcome to the One-Piece wiki!
+# Welcome to the One-Piece wiki!
 
-# # Conteúdo para fãs de códigos, música e One Piece!
+## Conteúdo para fãs de códigos, música e One Piece!
